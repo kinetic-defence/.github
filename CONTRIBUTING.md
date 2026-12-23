@@ -14,4 +14,4 @@ These rules apply to every repository of the kinetic-defence organisation that h
 
 ## Licence
 
-No licence has been chosen for the project's own text and code yet. Until one is, please open an issue before you prepare a substantial contribution.
+Documents and code are under the [MIT licence](https://github.com/kinetic-defence/.github/blob/main/LICENSE). By contributing you agree that your contribution is under the same licence.
