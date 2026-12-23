@@ -43,4 +43,4 @@ The architecture (layers, requirements, decision records and model) is not publi
 
 ## Licence
 
-Not chosen yet.
+[MIT](https://github.com/kinetic-defence/.github/blob/main/LICENSE), for documents and code.
