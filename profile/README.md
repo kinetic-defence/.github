@@ -31,10 +31,11 @@ The letters spell the name. They are not the order in which a request meets the 
 
 | Repository | Content |
 | :-- | :-- |
+| [kinetic-defence-architecture](https://github.com/kinetic-defence/kinetic-defence-architecture) | The architecture: layers, projects, requirements, decision records and model |
 | [.github](https://github.com/kinetic-defence/.github) | This profile and the default contribution, security and pull request files |
 | [kinetic-defence.github.io](https://github.com/kinetic-defence/kinetic-defence.github.io) | The [homepage](https://kinetic-defence.github.io/) |
 
-The architecture (layers, requirements, decision records and model) is not published yet.
+The architecture is a first draft. Every decision is proposed, and nothing is built or tested.
 
 ## Contributing and security
 
