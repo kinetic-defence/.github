@@ -2,7 +2,7 @@
 
 An open-source reference architecture for defence in depth. Assume that each layer will fail, and make the next one independent of it.
 
-**Status: first draft.** Most decisions are still proposed. Nothing is built or tested, so do not rely on it to protect a real environment. The homepage is [kinetic-defence.github.io](https://kinetic-defence.github.io/).
+**Status: first draft.** Some decisions are still proposed. Nothing is built or tested, so do not rely on it to protect a real environment. The homepage is [kinetic-defence.github.io](https://kinetic-defence.github.io/).
 
 ## The seven layers
 
@@ -35,7 +35,7 @@ The letters spell the name. They are not the order in which a request meets the 
 | [.github](https://github.com/kinetic-defence/.github) | This profile and the default contribution, security and pull request files |
 | [kinetic-defence.github.io](https://github.com/kinetic-defence/kinetic-defence.github.io) | The [homepage](https://kinetic-defence.github.io/) |
 
-The architecture is a first draft. Most decisions are still proposed, and nothing is built or tested.
+The architecture is a first draft. Some decisions are still proposed, and nothing is built or tested.
 
 ## Contributing and security
 
