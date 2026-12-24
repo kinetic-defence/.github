@@ -2,8 +2,8 @@
 
 These rules apply to every repository of the kinetic-defence organisation that has no `CONTRIBUTING.md` of its own.
 
-- **Where a change goes.** Public profile and default community files: [`.github`](https://github.com/kinetic-defence/.github). Homepage: [`kinetic-defence.github.io`](https://github.com/kinetic-defence/kinetic-defence.github.io). The architecture itself is not published yet.
-- **Issues** are tracked in [`.github`](https://github.com/kinetic-defence/.github/issues) until the architecture has a public repository.
+- **Where a change goes.** Layers, projects, requirements and decisions: [`kinetic-defence-architecture`](https://github.com/kinetic-defence/kinetic-defence-architecture). The other repositories follow it. Public profile and default community files: [`.github`](https://github.com/kinetic-defence/.github). Homepage: [`kinetic-defence.github.io`](https://github.com/kinetic-defence/kinetic-defence.github.io).
+- **Issues** about the architecture belong in [its repository](https://github.com/kinetic-defence/kinetic-defence-architecture/issues), and all others in [`.github`](https://github.com/kinetic-defence/.github/issues).
 - **Pull requests only.** `main` is protected in every public repository: branch, open a pull request, squash merge. The description has three sections: intent, process mapping, acceptance criteria met.
 - **Sign off every commit** under the [Developer Certificate of Origin](https://developercertificate.org/): `git commit -s`. The `dco` check refuses a pull request with a commit that is not signed off. Commits on `main` are also cryptographically signed.
 - **Name the tools** that produced a substantial part of a change with an `Assisted-by:` trailer.
