@@ -2,7 +2,7 @@
 
 This policy applies to every repository of the kinetic-defence organisation that has no `SECURITY.md` of its own.
 
-> **Status: first draft.** KINETIC Defence is a proposed architecture. Nothing in it is built or tested, so do not rely on it to protect a real environment.
+> **Status: first draft.** KINETIC Defence is a proposed architecture. A prototype is being built and tested, but it cannot demonstrate the architecture yet, so do not rely on it to protect a real environment.
 
 ## Reporting a vulnerability
 
