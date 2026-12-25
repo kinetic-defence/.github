@@ -2,7 +2,13 @@
 
 An open-source reference architecture for defence in depth. Assume that each layer will fail, and make the next one independent of it.
 
-**Status: first draft.** The first decisions are made, but nothing is built or tested, so do not rely on it to protect a real environment. The homepage is [kinetic-defence.github.io](https://kinetic-defence.github.io/).
+**Status: first draft.** A prototype is being built and tested, but it cannot demonstrate the architecture yet, so do not rely on it to protect a real environment. The homepage is [kinetic-defence.github.io](https://kinetic-defence.github.io/).
+
+## Status and ambition
+
+- **Now: a prototype.** This reference architecture is being built and tested in a test lab.
+- **Next: examples to try.** Once the prototype can demonstrate the architecture, tangible examples that people can try out will be released.
+- **Ambition: the missing glue code.** The ambition is also to build all the glue code for integrations between existing open-source projects that are not in place today.
 
 ## The seven layers
 
@@ -34,8 +40,6 @@ The letters spell the name. They are not the order in which a request meets the 
 | [kinetic-defence-architecture](https://github.com/kinetic-defence/kinetic-defence-architecture) | The architecture: layers, projects, requirements, decision records and model |
 | [.github](https://github.com/kinetic-defence/.github) | This profile and the default contribution, security and pull request files |
 | [kinetic-defence.github.io](https://github.com/kinetic-defence/kinetic-defence.github.io) | The [homepage](https://kinetic-defence.github.io/) |
-
-The architecture is a first draft. The first decisions are made, but nothing is built or tested.
 
 ## Contributing and security
 
